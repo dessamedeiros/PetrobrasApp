@@ -1,0 +1,3 @@
+// A conta Apple de cada pessoa fica em Assinatura.local.xcconfig, que não vai para o GitHub.
+// Para criar o seu: DEVELOPMENT_TEAM = SEU_TEAM_ID
+#include? "Assinatura.local.xcconfig"
